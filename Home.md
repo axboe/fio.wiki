@@ -1,6 +1,6 @@
 Welcome to the fio wiki!
 Hi not sure if this is the correct place to put this question, but I am having a problem compiling fio under windows. 
-The build seems to be stuck after the engines/windowsaio.o object file was built. Any and all help greatly appreciated.
+The build seems to be stuck after the engines/windowsaio.o object file was built. Has anybody else experienced this problem? Any and all help greatly appreciated.
 
 Here is a listing from the build.
 
